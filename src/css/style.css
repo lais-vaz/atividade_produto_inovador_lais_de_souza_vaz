@@ -1,0 +1,89 @@
+ /*COR DO CABECALHO FUNDO E LETRA*/
+header {
+    background-color: #6b8e69; 
+    color: rgb(20, 5, 5);
+    text-align: center;
+    padding: 10px 0; 
+}
+
+/*COR DO CORPO INTEIRO E ESCRITAS*/
+body {
+    font-family: 'Helvetica Neue', sans-serif;
+    background-color: #c8dcc7; /* Fundo cinza claro */
+    color: #111111; /* Cor de texto principal */
+    line-height: 1.6;
+}
+
+ /*COR DA TABELA*/
+table {  
+    background-color: #f1f3f7;
+    border-color: #000000;
+
+}
+
+/* Navegação (o que é, especificacoes...) */
+header nav ul {
+    list-style: none; 
+    padding:;
+    display: flex; 
+    justify-content: ; 
+}
+/* Espaçamento entre itens do menu */
+header nav li {
+    margin: 0 0.5rem; /
+    
+}
+/*COR DA LETRA DO CABECALHO*/
+header nav a {
+    color: rgb(2, 0, 0);
+    text-decoration: none;
+    padding: 0.6rem 1rem; 
+    display: block; 
+    transition: background-color 0.3s ease; 
+}
+
+header nav a:hover {
+    background-color: #34495e; /* Cor ligeiramente mais clara no hover */
+    border-radius: 4px; /* Cantos arredondados no hover */
+}
+
+/* Conteúdo Principal */
+main {
+    padding: 1.5rem; /* Usando rem */
+}
+
+/* Artigos (Posts) */
+.post {
+    background-color: white;
+    margin: 1.5rem auto; /* Usando rem e auto para centralizar */
+    padding: 1.5rem; /* Usando rem */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra suave */
+    max-width: 800px; /* Limita a largura máxima */
+}
+
+
+
+/* Imagens dentro dos posts */
+.imagem-post {
+    width: 100%; /* LARGURA*/
+    height: 340px; /*ALTURA*/
+    object-fit: cover; 
+    border-radius: 10px;  /*BORDA */
+    margin-bottom: 1rem; /* ESPACAMENTO */
+}
+
+
+
+section button{
+    background-color: #6b8e69;
+
+/* Rodapé */
+footer {
+    background-color: #6b8e69; /* Azul escuro */
+    color: rgb(23, 1, 1);
+    text-align: center;
+    padding: 1rem 0; /* Usando rem */
+    font-size: 0.9rem; /* Usando rem */
+    margin-top: 2rem; /* Usando rem */
+}
